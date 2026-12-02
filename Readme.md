@@ -1,1 +1,1 @@
-# this is readme file we are doing the devOps workshop
+#this is the devOps wokshop
